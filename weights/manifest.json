@@ -1,0 +1,12 @@
+{
+  "repository": "wangwei64/ltx-restore-balanced",
+  "tag": "ltx-balanced-independent-v1-20261219",
+  "restorer": {
+    "filename": "ltx-independent-restorer.pt",
+    "sha256": "995297d0c055861258b2f5b31736f137dff8382c29bf4337267cb641e5ff1cbc",
+    "bytes": 295003055,
+    "tensors": 968,
+    "source_sha256": "3cc1f468c1653c4d6122d6705cd4403c0eca33707b1a0832b5dfe81c3be7a1f2"
+  },
+  "calibration_sha256": "909f17807b378cc602263199c469de96210c4721cdea6164f399f31b0f8e2a3e"
+}

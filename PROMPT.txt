@@ -1,0 +1,8 @@
+请从以下公开发布页下载 LTX-Video 2B 0.9.6 dev 显存均衡版，按 README 完成全量实验。
+https://github.com/wangwei64/ltx-restore-balanced/releases/tag/ltx-balanced-independent-v1-20261219
+
+校验代码、独立训练恢复权重和校准文件。固定 balanced，1216×704、121 帧、30 fps、50 步、预热 10 步、CFG 3、STG 1、rescale 0.7、STG block 19、动态 flow 0.1、τ=0.01。不重训，不混用旧权重或历史视频。
+
+VBench 全部 946 条记录按原文去重为 944 条，固定种子 0、42、114514。每组同卡同噪声跑 Native、Low、Mid、High（β=0.1/1/2），共 11,328 条。先独立试跑四版，核对画面、恢复与稀疏更新、显存、耗时和磁盘，验证通过后分片全量运行。失败保留日志并续跑。
+
+逐帧对齐原生视频计算 LPIPS、SSIM、PSNR，完成 VBench 16 维和质量、语义、总分，注明采用三种子且闪烁维度未预筛。交付四版质量、耗时、加速比、峰值显存和平均刷新率对比表，保留逐样本记录与失败清单。禁止复制补样、混用试跑或缺项报总分。
